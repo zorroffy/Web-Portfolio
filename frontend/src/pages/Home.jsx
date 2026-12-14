@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { useAuth } from '../AuthContext.jsx';
 
 // the name and skills go here
-const NAME = 'Sherap';
+const NAME = 'Tenzin Sherap';
 const skillsList = ['JavaScript', 'MongoDB', 'JWT Auth', 'React', 'REST APIs', 'Node.js', 'Express'];
 
 export default function Home() {
